@@ -1,0 +1,10 @@
+Flask
+requests
+pytest
+subprocess32
+pyyaml
+colorama
+beautifulsoup4
+lxml
+sqlalchemy
+paramiko

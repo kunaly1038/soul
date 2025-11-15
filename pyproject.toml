@@ -1,0 +1,24 @@
+[tool]
+name = "kali-hacking-framework"
+version = "0.1.0"
+description = "A framework for orchestrating hacking tools in Kali Linux."
+authors = ["Your Name <youremail@example.com>"]
+license = { file = "LICENSE" }
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+dependencies = [
+    "requests",
+    "subprocess32",
+    "pyyaml",
+    "colorama"
+]
+
+[tool.black]
+line-length = 88
+
+[tool.isort]
+profile = "black"
